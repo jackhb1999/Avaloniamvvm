@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avaloniamvvm", "Avaloniamvvm\Avaloniamvvm.csproj", "{2414DCCB-5D22-4A5A-8C68-1BC89912CF2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AvaloniamvvmLibrary", "AvaloniamvvmLibrary\AvaloniamvvmLibrary.csproj", "{2B67826A-FDE6-4082-BA69-5177AA5C10AC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2414DCCB-5D22-4A5A-8C68-1BC89912CF2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2414DCCB-5D22-4A5A-8C68-1BC89912CF2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2414DCCB-5D22-4A5A-8C68-1BC89912CF2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2414DCCB-5D22-4A5A-8C68-1BC89912CF2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B67826A-FDE6-4082-BA69-5177AA5C10AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B67826A-FDE6-4082-BA69-5177AA5C10AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B67826A-FDE6-4082-BA69-5177AA5C10AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B67826A-FDE6-4082-BA69-5177AA5C10AC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
